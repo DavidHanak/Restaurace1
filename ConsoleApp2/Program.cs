@@ -1,4 +1,6 @@
-﻿namespace ProjektRestaurace1
+﻿
+
+namespace ProjektRestaurace1
 {
     internal class Program
     {
@@ -10,8 +12,27 @@
             Console.WriteLine("3 - Smažený sýr");
 
             string volba = Console.ReadLine();
-            Console.WriteLine("Vybral jste si možnost: " + volba);
+            string vybraneJidlo = "";
+
+            switch (volba)
+            {
+                case "1":
+                    vybraneJidlo = "Svíčkovou";
+                    break;
+                case "2":
+                    vybraneJidlo = "Řízek s bramborem";
+                    break;
+                case "3":
+                    vybraneJidlo = "Smažený sýr";
+                    break;
+                default:
+                    vybraneJidlo = "Neznámé jídlo";
+                    break;
+            }
+
+            Console.WriteLine($"Skvělá volba! Nesu vám {vybraneJidlo}. Dobrou chuť!");
         }
     }
 }
+
 
